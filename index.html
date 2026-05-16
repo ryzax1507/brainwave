@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1024">
+    <title>Brainwave - XII TKJ 2 | Neo-Brutalism</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="grid-background"></div>
+
+    <!-- Background Music -->
+    <audio id="bgm" src="Perunggu - Ini Abadi (Video Lirik) [qQDaxjLReck].mp3" loop autoplay preload="auto"></audio>
+    <button id="music-toggle" class="music-btn bg-pink" title="Play/Pause Music">
+        <i class="fas fa-music"></i>
+    </button>
+
+    <!-- Floating Pill Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">Brainwave.</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#teacher">Teacher</a>
+            <a href="#students">Squad</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+        <a href="#contact" class="btn-black small">Stay Connected</a>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="status-pill">
+                <span class="dot"></span> WELCOME TO OUR CLASS
+            </div>
+
+            <div class="hero-typography">
+                <div class="text-line">BRAINWAVE</div>
+                <div class="text-line">
+                    <span class="sticker-text bg-yellow text-pink tilted">XII TKJ 2</span>
+                </div>
+                <div class="text-line outline-text">SQUAD.</div>
+            </div>
+
+            <!-- Floating Stickers Background -->
+            <div class="floating-sticker sticker-1" style="--rot: -10deg;" title="Network"><i class="fas fa-network-wired"></i></div>
+            <div class="floating-sticker sticker-2" style="--rot: 15deg;" title="Computer"><i class="fas fa-laptop-code"></i></div>
+            <div class="floating-sticker sticker-3" style="--rot: 5deg;" title="Server"><i class="fas fa-server"></i></div>
+        </section>
+
+        <!-- Teacher Section -->
+        <section id="teacher" class="teacher">
+            <div class="section-badge bg-pink">OUR TEACHER</div>
+            <div class="neo-card flex-card bg-light-blue">
+                <div class="profile-img-wrapper">
+                    <!-- Assuming Dwi Hastuti Hidayat image or placeholder -->
+                    <img src="https://images.unsplash.com/photo-1544717302-de2939b7ef71?q=80&w=2000&auto=format&fit=crop" alt="Dwi Hastuti Hidayat">
+                    <div class="tag-sticker">Dwi Hastuti H., S.Pd.</div>
+                </div>
+                <div class="about-text">
+                    <h2><i class="fas fa-quote-left text-pink"></i> INSPIRING</h2>
+                    <p>"Pendidikan adalah pilar dari masa depan. Teruslah berkarya dan berinovasi dalam memajukan teknologi."</p>
+                    <div class="skills-wrapper">
+                        <span class="btn-black small bg-yellow text-black" style="color: black !important">Wali Kelas</span>
+                        <span class="btn-black small bg-green text-black" style="color: black !important">Pembimbing</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Name Tag Cloud -->
+        <section id="interactive" class="interactive">
+            <div class="neo-card interactive-card bg-purple">
+                <h2 style="font-size: 3rem; font-weight: 900; margin-bottom: 20px; color: white; text-shadow: 4px 4px 0px black; border-bottom: 4px solid black; padding-bottom: 10px; display: inline-block;">THE MEMBERS</h2>
+                <div class="tag-cloud-container" id="tag-cloud">
+                    <!-- Dynamic tags will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Students Section -->
+        <section id="students" class="students">
+            <div class="section-badge bg-yellow">THE SQUAD</div>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Find a classmate..." id="searchInput">
+            </div>
+            
+            <div class="students-grid" id="studentsGrid">
+                <!-- Students from original logic -->
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/AGUSTINA%20NOVITA.JPG')"></div>
+                    <h4>Agustina Novita</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/ALUN%20PRATAMA%20SAPUTRA.JPG')"></div>
+                    <h4>Alun Pratama Saputra</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('https://api.dicebear.com/7.x/initials/svg?seed=Alwi+Fahri&backgroundColor=3b82f6&textColor=ffffff')"></div>
+                    <h4>Alwi Fahri</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/APRIL%20YANTI.JPG')"></div>
+                    <h4>April Yanti</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/DHIRGA%20RADITYA%20RUSLI.JPG')"></div>
+                    <h4>Dhirga Raditya Rusli</h4>
+                    <p>Wakil Ketua</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Dwi%20Aliyah%20Anggraeny.JPG')"></div>
+                    <h4>Dwi Aliyah Anggraeny</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Fahrisal%20Basri.JPG')"></div>
+                    <h4>Fahrisal Basri</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Fajar%20Ramadhan.JPG')"></div>
+                    <h4>Fajar Ramadhan</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/HAIDIR%20ILHAM.JPG')"></div>
+                    <h4>Haidir Ilham</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/IMAM%20MALIK.JPG')"></div>
+                    <h4>Imam Malik</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/KASMIA.JPG')"></div>
+                    <h4>Kasmia</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/MARSYAH%20HIKMAYANI%20NUR.JPG')"></div>
+                    <h4>Marsyah Hikmayani Nur</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/MUH%20TAUFIQURRAHMAN.JPG')"></div>
+                    <h4>Muh. Taufiqurrahman</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Muhammad%20Abdillah.JPG')"></div>
+                    <h4>Muhammad Abdillah</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Muhammad%20Hilmy%20Roihan.JPG')"></div>
+                    <h4>Muhammad Hilmy Roihan</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Muhammad%20Rezky.JPG')"></div>
+                    <h4>Muhammad Rezky</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/MUHAMMAD%20RHEYHAN%20AHMAD.JPG')"></div>
+                    <h4>Muhammad Rheyhan Ahmad</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Nur%20Afifah.JPG')"></div>
+                    <h4>Nur Afifah</h4>
+                    <p>Bendahara</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/NUR%20ARDIANSYAH.JPG')"></div>
+                    <h4>Nur Ardiansyah</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Nur%20Awaliyah%20Zahra.JPG')"></div>
+                    <h4>Nur Awaliyah Zahra</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/NUR%20INSYANI.JPG')"></div>
+                    <h4>Nur Insyani</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Nurannisa%20Amanda.JPG')"></div>
+                    <h4>Nurannisa Amanda</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/nursal%20sabila%20febrianti.JPG')"></div>
+                    <h4>Nursal Sabila Febrianti</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Nurul%20Fitri%20Ramadani.JPG')"></div>
+                    <h4>Nurul Fitri Ramadani</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Nurul%20Kharana.JPG')"></div>
+                    <h4>Nurul Kharana</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/PUTRI%20RESKI%20KIRANA.JPG')"></div>
+                    <h4>Putri Reski Kirana</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Rahmat%20Hidayat.JPG')"></div>
+                    <h4>Rahmat Hidayat</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('https://api.dicebear.com/7.x/initials/svg?seed=Rasya+Aditiya&backgroundColor=3b82f6&textColor=ffffff')"></div>
+                    <h4>Rasya Aditiya</h4>
+                    <p>Ketua Kelas</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Riska%20Tahir.JPG')"></div>
+                    <h4>Riska Tahir</h4>
+                    <p>Sekretaris</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/SARIPUDDIN.JPG')"></div>
+                    <h4>Saripuddin</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Suci%20Ramadhani.JPG')"></div>
+                    <h4>Suci Ramadhani</h4>
+                    <p>Student</p>
+                </div>
+                <div class="student-card">
+                    <div class="student-img" style="background-image: url('siswa/Zaskia%20Apriliana%20Noer.JPG')"></div>
+                    <h4>Zaskia Apriliana Noer</h4>
+                    <p>Student</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="section-badge bg-green">MOMENTS</div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be dynamically generated by JS -->
+            </div>
+            <div class="gallery-pagination" id="galleryPagination">
+                <!-- Pagination buttons will be dynamically generated by JS -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="neo-card contact-card bg-blue">
+                <div class="smiley-sticker"><i class="fas fa-grin-stars"></i></div>
+                <h2 class="huge-text" style="color: white; text-shadow: 4px 4px 0px black;">STAY CONNECTED</h2>
+                <div class="socials">
+                    <a href="https://www.instagram.com/brainwave_class02" target="_blank" class="btn-black bg-yellow" style="color: black !important;"><i class="fab fa-instagram"></i> INSTAGRAM</a>
+                    <a href="https://www.tiktok.com/@brainwave_class02" target="_blank" class="btn-black bg-pink"><i class="fab fa-tiktok"></i> TIKTOK</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Brainwave - XII TKJ 2 | @ryzax.tech</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
